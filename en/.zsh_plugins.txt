@@ -1,0 +1,45 @@
+# Plugin List for Antidote
+# ~/.zsh_plugins.txt
+
+# ---> Theme <---
+# Powerlevel10k
+# You can refresh your P10K prompt typing in a terminal: p10k configure
+romkatv/powerlevel10k
+
+# ---> Autocompletion <---
+# Makes zsh compinit work much better
+mattmc3/ez-compinit
+# Adds additional completions to zsh
+zsh-users/zsh-completions
+# Completion style setup (autoload functions + zshzoo style)
+belak/zsh-utils path:completion/functions kind:autoload post:compstyle_zshzoo_setup
+
+# ---> History <---
+# Adds history utilities
+belak/zsh-utils path:history
+
+# ---> fzf Utilities <---
+# It's important to have fzf installed for these plugins!
+# Debian/Ubuntu: sudo apt install fzf
+# Fedora: sudo dnf install fzf
+# Arch Linux: sudo pacman -S fzf
+# Tab autocompletion integration with fzf
+Aloxaf/fzf-tab
+# Tab autocompletion improvements (with fzf)
+lincheney/fzf-tab-completion
+
+# ---> Functionality Plugins <---
+# Syntax highlighting
+zdharma-continuum/fast-syntax-highlighting
+# Automatic suggestions based on history
+zsh-users/zsh-autosuggestions
+# Use Up/Down arrows to search history by substring
+zsh-users/zsh-history-substring-search
+
+# ---> Oh My Zsh (OMZ) Plugins <---
+# Allows loading OMZ plugins
+getantidote/use-omz
+# Forgot 'sudo' before 'apt update'? Press Esc twice and you're set!
+ohmyzsh/ohmyzsh path:plugins/sudo
+# Change directories with a single command using waypoints (wd)
+ohmyzsh/ohmyzsh path:plugins/wd

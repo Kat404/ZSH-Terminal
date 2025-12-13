@@ -1,0 +1,37 @@
+# This is a personal preference configuration for Powerlevel10k using the Rainbow option.
+# It uses different colors than the defaults for better visualization with the Catppuccin Mocha theme using the kitty terminal.
+# Previous directories will have a navy blue color and the current directory will have a bright red color.
+# If you want to use it, you must look for the 'dir: current directory' section, remove all configuration before 'local anchor files'
+
+# =============================================================
+#                  Segment: Directory (dir) 
+# =============================================================
+
+# 1. Color for the directory path and the home icon.
+# We return to the original blue ('067') and give it a touch more intensity ('068').
+# It is a light, vibrant and very readable blue.
+POWERLEVEL9K_DIR_FOREGROUND='020'
+
+# 2. Color for the current directory/file and the '~' symbol.
+# We will use a wine red ('125') for strong and clear contrast.
+POWERLEVEL9K_DIR_FOREGROUND_CURRENT_DIR='125'
+
+# We make the anchor (~) match the color of the current directory for consistency.
+POWERLEVEL9K_DIR_ANCHOR_FOREGROUND='125'
+
+# Current directory background color.
+  typeset -g POWERLEVEL9K_DIR_BACKGROUND=4
+  # Default current directory foreground color.
+  # typeset -g POWERLEVEL9K_DIR_FOREGROUND=073
+  # If directory is too long, shorten some of its segments to the shortest possible unique
+  # prefix. The shortened directory can be tab-completed to the original.
+  typeset -g POWERLEVEL9K_SHORTEN_STRATEGY=truncate_to_unique
+  # Replace removed segment suffixes with this symbol.
+  typeset -g POWERLEVEL9K_SHORTEN_DELIMITER=
+  # Color of the shortened directory segments.
+  typeset -g POWERLEVEL9K_DIR_SHORTENED_FOREGROUND=250
+  # Color of the anchor directory segments. Anchor segments are never shortened. The first
+  # segment is always an anchor.
+  # typeset -g POWERLEVEL9K_DIR_ANCHOR_FOREGROUND=177
+  # Display anchor directory segments in bold.
+  typeset -g POWERLEVEL9K_DIR_ANCHOR_BOLD=true

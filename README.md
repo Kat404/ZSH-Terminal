@@ -19,6 +19,7 @@
 13. [Yazi - Terminal File Browser](#yazi---terminal-file-browser)
 14. [Antidote - Zsh Plugin Manager](#antidote---zsh-plugin-manager)
 15. [Powerlevel10k Customization](#powerlevel10k-customization)
+16. [License](#license)
 
 ## 📦 Zsh Installation <a id="zsh-installation"></a> <small><a href="#table-of-contents" title="Back to top">↥</a></small>
 
@@ -377,10 +378,9 @@ alias cls="clear"
 alias fsh="fastfetch"
 alias nsh="neofetch"
 
-# Spanish commands
-alias salir="exit"
-alias ir="cd"
-alias cds="yazi"  # File manager
+# English commands
+alias go="cd"
+alias dirs="yazi"  # File manager
 ```
 
 Reload the configuration:
@@ -493,7 +493,7 @@ git clone --depth=1 https://github.com/mattmc3/antidote.git ${ZDOTDIR:-$HOME}/.a
     zsh-users/zsh-syntax-highlighting
     ```
 
-    - Or add the carefully curated plugins from this repository to your [`~/.zsh_plugins.txt`](/.zsh_plugins.txt) file.
+    - Or add the carefully curated plugins from this repository to your [`~/.zsh_plugins.txt`](/en/.zsh_plugins.txt) file.
 
 3.  Add the following code to your `~/.zshrc` file:
 
@@ -502,7 +502,7 @@ git clone --depth=1 https://github.com/mattmc3/antidote.git ${ZDOTDIR:-$HOME}/.a
     antidote load
     ```
 
-    - Or add the out-of-the-box customized code from this repository to your [`~/.zshrc`](/.zshrc) file.
+    - Or add the out-of-the-box customized code from this repository to your [`~/.zshrc`](/en/.zshrc) file.
 
 4.  Configure your aliases and keybindings:
 
@@ -543,6 +543,8 @@ git clone --depth=1 https://github.com/mattmc3/antidote.git ${ZDOTDIR:-$HOME}/.a
     ```
 
     > 💡 **Tip:** The configuration files include commented-out examples that you can uncomment or modify as needed.
+    >
+    > 📝 **Note:** All the out-of-the-box *ZSH* configuration can be found [here](/en/zshrc.d/).
 
 5.  Reload the configuration:
 
@@ -562,3 +564,9 @@ p10k configure
 
 Follow the wizard to customize your prompt.
 How about that? Easy, right?
+
+## 📜 License <a id="license"></a> <small><a href="#table-of-contents" title="Back to top">↥</a></small>
+
+This repository has a [**completely free (un)license**](UNLICENSE), its purpose is to facilitate the introduction of new people to Unix-like environments and you can get used to using the *first layer of a terminal emulator*: **The shell**, which in this case is **Z Shell**, a powerful, intuitive, feature-rich, and POSIX-compatible shell.
+
+🌟 If you liked the repository, **leave a star**, it helps me a lot to continue bringing beautiful, modern, and useful information-filled repositories.

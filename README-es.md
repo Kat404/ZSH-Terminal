@@ -19,6 +19,7 @@
 13. [Yazi - Navegador de Archivos en Terminal](#yazi---navegador-de-archivos-en-terminal)
 14. [Antidote - Gestor de Plugins para Zsh](#antidote---gestor-de-plugins-para-zsh)
 15. [Personalización de Powerlevel10k](#personalizacion-de-powerlevel10k)
+16. [Licencia](#licencia)
 
 ## 📦 Instalación de Zsh <a id="instalacion-de-zsh"></a> <small><a href="#tabla-de-contenidos" title="Volver al índice">↥</a></small>
 
@@ -500,7 +501,7 @@ git clone --depth=1 https://github.com/mattmc3/antidote.git ${ZDOTDIR:-$HOME}/.a
    zsh-users/zsh-syntax-highlighting
    ```
 
-    - O añade los plugins seleccionadamente curados de este repostorio en tu archivo [`~/.zsh_plugins.txt`](/.zsh_plugins.txt).
+    - O añade los plugins seleccionadamente curados de este repostorio en tu archivo [`~/.zsh_plugins.txt`](/es/.zsh_plugins.txt).
 
 3. Añade el siguiente código al archivo `~/.zshrc`:
 
@@ -509,7 +510,7 @@ git clone --depth=1 https://github.com/mattmc3/antidote.git ${ZDOTDIR:-$HOME}/.a
    antidote load
    ```
 
-   - O añade el código ya personalizado out-of-the-box de este repositorio en tu archivo [`~/.zshrc`](/.zshrc).
+   - O añade el código ya personalizado out-of-the-box de este repositorio en tu archivo [`~/.zshrc`](/es/.zshrc).
 
 4. Configura tus aliases y atajos de teclado:
 
@@ -550,6 +551,8 @@ git clone --depth=1 https://github.com/mattmc3/antidote.git ${ZDOTDIR:-$HOME}/.a
    ```
 
    > 💡 **Consejo:** Los archivos de configuración incluyen ejemplos comentados que puedes descomentar o modificar según necesites.
+   >
+   > 📝 **Nota:** Toda la configuración preconfigurada (con batería incluidas) de ZSH puede ser encontrada [aquí](/es/zshrc.d/).
 
 5. Recarga la configuración:
 
@@ -569,3 +572,9 @@ p10k configure
 
 Sigue el asistente para personalizar tu prompt.
 ¿Qué tal? ¿Fácil verdad?
+
+## 📜 Licencia <a id="licencia"></a> <small><a href="#tabla-de-contenidos" title="Volver al índice">↥</a></small>
+
+Este repositorio tiene una [**(des)licencia totalmente libre**](UNLICENSE), su propósito es facilitar la introducción a nuevas personas a los entornos Unix-like y puedes acostumbrarse a usar la *primera capa de un emulador de terminal*: **La shell**, que es este caso es **Z Shell**, una shell poderosa, intuitiva, llena de características y compatible con POSIX.
+
+🌟 Si te gustó el repositorio, **deja un estrella**, me ayuda mucho para seguir trayendo repositorios bonitos, modernos y llenos de información útil.

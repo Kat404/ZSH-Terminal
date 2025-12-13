@@ -6,22 +6,22 @@
 # =============================================
 # Actualización del sistema y utilidades básicas
 # alias update='sudo apt update && sudo apt upgrade -y && flatpak update' # <-- Actualizar todo el sistema (APT) incluyendo Flatpaks
-# alias update='sudo apt update && sudo apt upgrade -y' # <-- Actualizar todo el sistema (APT)
-# alias update='sudo dnf update -y' # <-- Actualizar todo el sistema (DNF)
-# alias update='sudo dnf update -y && flatpak update' # <-- Actualizar todo el sistema (DNF) incluyendo Flatpaks
-# alias update='paru -Syu && flatpak update' # <-- Actualizar todo el sistema incluyendo AUR (usando Paru) y Flatpak
-# alias update='sudo pacman -Syu && flatpak update' # <-- Actualizar todo el sistema (sin incluir AUR) incluyendo Flatpak
+# alias update='sudo apt update && sudo apt upgrade -y'                   # <-- Actualizar todo el sistema (APT)
+# alias update='sudo dnf update -y'                                       # <-- Actualizar todo el sistema (DNF)
+# alias update='sudo dnf update -y && flatpak update'                     # <-- Actualizar todo el sistema (DNF) incluyendo Flatpaks
+# alias update='paru && flatpak update'                                   # <-- Actualizar todo el sistema incluyendo AUR (usando Paru) y Flatpak
+# alias update='sudo pacman -Syu && flatpak update'                       # <-- Actualizar todo el sistema (sin incluir AUR) incluyendo Flatpak
 alias cleanup='sudo pacman -Rns (pacman -Qtdq)' # <-- Limpia paquetes huérfanos en Arch Linux
-alias fsh='fastfetch' # <-- Menos letras = Más velocidad
-alias salir='exit' # <-- Españolización
-alias cls='clear' # <-- Menos letras = Más velocidad
+alias fsh='fastfetch'                           # <-- Menos letras = Más velocidad
+alias salir='exit'                              # <-- Españolización
+alias cls='clear'                               # <-- Menos letras = Más velocidad
 
 # =============================================
 # 2.        NAVEGACIÓN DE DIRECTORIOS
 # =============================================
 # Comandos para moverse entre directorios
 alias ir='cd'                    # <-- Españolización
-alias cds='yazi'                 # <-- Mayor coherencia sobre la función de yazi, se prioriza velocidad de tecleo
+alias dirs='yazi'                 # <-- Mayor coherencia sobre la función de yazi, se prioriza velocidad de tecleo
 alias ..='cd ..'                 # <-- Subir un nivel de directorio
 alias ...='cd ../..'             # <-- Subir dos niveles de directorio
 alias ....='cd ../../..'         # <-- Subir tres niveles de directorio
@@ -68,44 +68,9 @@ alias gi='git init'               # <-- Inicializar un nuevo repositorio Git
 alias gs='git status'             # <-- Ver el estado del repositorio
 alias ga='git add'                # <-- Añadir archivos al staging
 alias gaa='git add --all'         # <-- Añadir todos los archivos al staging
-alias gc='git commit'          # <-- Hacer commit con mensaje
+alias gc='git commit'             # <-- Hacer commit con mensaje
 alias glo='git log --oneline'     # <-- Ver historial de commits en una línea
 alias glo5='git log --oneline -5' # <-- Ver últimos 5 commits en una línea
 alias gco='git checkout'          # <-- Cambiar de rama o versión
 alias gbr='git branch'            # <-- Listar, crear o eliminar ramas
 alias gp='git push'               # <-- Subir cambios al repositorio remoto
-
-# =============================================
-# 7.             RUST Y CARGO
-# =============================================
-# Aliases/shortcuts para un workflow más fluido usando Rust y Cargo
-
-# --- Creación y Comprobación ---
-alias cn='cargo new'        # <-- Crear un nuevo proyecto (binario)
-alias cnl='cargo new --lib' # <-- Crear un nuevo proyecto (biblioteca)
-alias cc='cargo check'      # <-- Comprobar el código (rápido, sin compilar)
-
-# --- Compilación (Build) ---
-alias cb='cargo build'            # <-- Compilar el proyecto (modo debug)
-alias cbr='cargo build --release' # <-- Compilar el proyecto (modo release, optimizado)
-
-# --- Ejecución (Run) ---
-alias cr='cargo run'            # <-- Compilar y ejecutar (modo debug)
-alias crr='cargo run --release' # <-- Compilar y ejecutar (modo release)
-
-# --- Pruebas (Test) ---
-alias ct='cargo test'            # <-- Ejecutar los tests (modo debug)
-alias ctr='cargo test --release' # <-- Ejecutar los tests (modo release)
-
-# --- Calidad y Formato ---
-alias cf='cargo fmt'                # <-- Formatear el código
-alias ccl='cargo clippy'            # <-- Ejecutar el linter (análisis de código)
-alias cclr='cargo clippy --release' # <-- Ejecutar el linter (modo release)
-
-# --- Utilidades ---
-alias cu='cargo update'       # <-- Actualizar las dependencias (Cargo.lock)
-alias cdo='cargo doc'         # <-- Generar la documentación
-alias cdoo='cargo doc --open' # <-- Generar y abrir la documentación
-
-# --- Ecosistema (Rustup) ---
-alias ru='rustup update' # <-- Actualizar el toolchain de Rust
