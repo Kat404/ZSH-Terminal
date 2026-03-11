@@ -198,6 +198,12 @@ Eliminar directorio con contenido (¡Usar con precaución!):
 rm -r directorio_con_contenido/
 ```
 
+Eliminar recursivamente con autorización (tanto directorios como archivos):
+
+```zsh
+rm -rfi directorio_con_contenido_importante/
+```
+
 ## 🛠️ Utilidades del Día a Día <a id="utilidades-del-dia-a-dia"></a> <small><a href="#tabla-de-contenidos" title="Volver al índice">↥</a></small>
 
 ### `sudo` - Ejecutar como superusuario

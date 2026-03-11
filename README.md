@@ -198,6 +198,12 @@ Delete a directory with content (Use with caution!):
 rm -r directory_with_content/
 ```
 
+Delete recursively with autorization (directories and its content):
+
+```zsh
+rm -rfi directory_with_important_content/
+```
+
 ## 🛠️ Day-to-Day Utilities <a id="day-to-day-utilities"></a> <small><a href="#table-of-contents" title="Back to top">↥</a></small>
 
 ### `sudo` - Execute as superuser
